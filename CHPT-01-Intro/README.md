@@ -159,6 +159,7 @@ List of Exercises
 | #152 [`Number the Lines in a File`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-152.py) | Files and Exceptions |
 | #153 [`Find the Longest Word in a File`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-153.py) | Files and Exceptions |
 | #154 [`Letter Frequencies`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-154.py) | Files and Exceptions |
+| #155 [`Words that Occur Most`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-155.py) | Files and Exceptions |
 
 Links and Appendix
 ========================================================
