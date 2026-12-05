@@ -166,6 +166,8 @@ List of Exercises
 | #159 [`Two Word Random Password`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-159.py) | Files and Exceptions |
 | #160 [`Weird Words`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-160.py) | Files and Exceptions |
 | #161 [`What’s that Element Again?`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-161.py) | Files and Exceptions |
+| #162 [`A Book with No E...`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-162.py) | Files and Exceptions |
+
 
 
 Links and Appendix
