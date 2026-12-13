@@ -173,6 +173,7 @@ List of Exercises
 | #166 [`Distinct Names`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-166.py) | Files and Exceptions |
 | #167 [`Spell Checker`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-167.py) | Files and Exceptions |
 | #168 [`Repeated Words`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-168.py) | Files and Exceptions |
+| #169 [`Redacting Text in a File`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-169.py) | Files and Exceptions |
 
 
 
