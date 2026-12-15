@@ -176,6 +176,7 @@ List of Exercises
 | #169 [`Redacting Text in a File`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-169.py) | Files and Exceptions |
 | #170 [`Missing Comments`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-170.py) | Files and Exceptions |
 | #171 [`Consistent Line Lengths`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-171.py) | Files and Exceptions |
+| #172 [`Words with Six Vowels in Order`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-172.py) | Files and Exceptions |
 
 
 
