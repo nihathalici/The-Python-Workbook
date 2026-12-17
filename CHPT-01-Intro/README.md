@@ -178,7 +178,7 @@ List of Exercises
 | #171 [`Consistent Line Lengths`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-171.py) | Files and Exceptions |
 | #172 [`Words with Six Vowels in Order`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-07-Files-and-Exceptions/Exer-172.py) | Files and Exceptions |
 | #173 [`Total the Values`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-173.py) | Recursion |
-
+| #174 [`Greatest Common Divisor`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-174.py) | Recursion |
 
 
 
