@@ -180,7 +180,7 @@ List of Exercises
 | #173 [`Total the Values`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-173.py) | Recursion |
 | #174 [`Greatest Common Divisor`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-174.py) | Recursion |
 | #175 [`Recursive Decimal to Binary`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-175.py) | Recursion |
-
+| #176 [`The NATO Phonetic Alphabet`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-176.py) | Recursion |
 
 
 Links and Appendix
