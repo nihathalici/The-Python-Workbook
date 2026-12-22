@@ -183,6 +183,7 @@ List of Exercises
 | #176 [`The NATO Phonetic Alphabet`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-176.py) | Recursion |
 | #177 [`Roman Numerals`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-177.py) | Recursion |
 | #178 [`Recursive Palindrome`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-178.py) | Recursion |
+| #179 [`Recursive Square Root`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-179.py) | Recursion |
 
 
 Links and Appendix
