@@ -186,7 +186,7 @@ List of Exercises
 | #179 [`Recursive Square Root`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-179.py) | Recursion |
 | #180 [`String Edit Distance`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-180.py) | Recursion |
 | #181 [`Possible Change`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-181.py) | Recursion |
-
+| #182 [`Spelling with Element Symbols`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-182.py) | Recursion |
 
 Links and Appendix
 ========================================================
