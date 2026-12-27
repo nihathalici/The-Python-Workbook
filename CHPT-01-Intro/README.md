@@ -187,6 +187,7 @@ List of Exercises
 | #180 [`String Edit Distance`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-180.py) | Recursion |
 | #181 [`Possible Change`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-181.py) | Recursion |
 | #182 [`Spelling with Element Symbols`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-182.py) | Recursion |
+| #183 [`Element Sequences`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-183.py) | Recursion |
 
 Links and Appendix
 ========================================================
