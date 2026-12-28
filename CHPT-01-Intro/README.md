@@ -189,6 +189,8 @@ List of Exercises
 | #182 [`Spelling with Element Symbols`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-182.py) | Recursion |
 | #183 [`Element Sequences`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-183.py) | Recursion |
 | #184 [`Flatten a List`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-184.py) | Recursion |
+| #185 [`Run-Length Decoding`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-08-Recursion/Exer-185.py) | Recursion |
+
 
 
 Links and Appendix
