@@ -10,6 +10,7 @@ List of Exercises
 | --- | --- |
 | #001 [`Mailing Address`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-01-Intro/Exer-001.py) | Introduction to Programming |
 | #002 [`Hello`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-01-Intro/Exer-002.py) | Introduction to Programming |
+| #003 [`Area of a Room`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-01-Intro/Exer-003.py) | Introduction to Programming |
 | #035 [`Even or Odd?`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-02-Decision-Making/Exer-035.py) | Decision Making |
 | #036 [`Dog Years`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-02-Decision-Making/Exer-036.py) | Decision Making |
 | #037 [`Vowel or Consonant`](https://github.com/nihathalici/The-Python-Workbook/blob/main/CHPT-02-Decision-Making/Exer-037.py) | Decision Making |
